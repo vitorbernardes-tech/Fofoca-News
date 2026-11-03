@@ -1,0 +1,46 @@
+*{
+  margin: 0px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding: 0px;
+  text-decoration: none;
+}
+
+body{
+  background-color: gray;
+}
+
+.logo {
+  background-color: darkmagenta;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  font-size: large;
+}
+
+.card {
+  background-color: white;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 10px;
+  margin: 50px auto;
+}
+
+.tCard {
+  font-size: 2rem;
+}
+
+.pCard {
+  font-size: 1.3rem;
+  color: darkslategray;
+}
+
+.tCard,.pCard {
+  margin-bottom: 20px;
+}
+
+.bCard {
+  background-color: darkorchid;
+  padding: 10px 15px;
+  border-radius: 5px;
+  color: white;
+}
