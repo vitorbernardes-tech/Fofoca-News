@@ -1,17 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../css/style.css">
-  <title>Esquema de Pirâmide da familia Charles?</title>
+  <link rel="icon" href="../components/image.png" type="image/png">
+  <title>Esquema de pirâmide da família Charles — Fofoca News</title>
 </head>
 <body>
 
-<header>
-<h1 class="logo">Fofoca News</h1>
-</header>
+  <header class="topo-site">
+    <div class="topo-container">
+      <a href="../index.html" class="logo">Fofoca News</a>
 
+      <div class="acoes-topo">
+        <button type="button" id="botao-tema" class="btn-tema" aria-pressed="false">
+          Ativar modo escuro
+        </button>
 
+        <button
+          type="button"
+          id="botao-menu"
+          class="btn-menu"
+          aria-label="Abrir ou fechar menu"
+          aria-expanded="false"
+          aria-controls="menu-navegacao"
+        >
+          ☰
+        </button>
+      </div>
+
+      <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
+        <ul class="lista-nav">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../pages/sobre.html">Sobre</a></li>
+          <li><a href="../pages/noticias.html">Notícias</a></li>
+          <li><a href="../pages/contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteudo-principal">
+    <article class="materia" aria-labelledby="titulo-noticia">
+      <header class="cabecalho-materia">
+        <h2 id="titulo-noticia">Esquema de pirâmide da família Charles</h2>
+        <p class="subtitulo-materia">
+          <strong>Novo golpe imobiliário promete comissão na parcela do apartamento e faz um vender para o outro</strong>
+        </p>
+        <address class="autor-materia">
+          Por Carlos Mendes, repórter especial de Economia e Picaretagem
+        </address>
+      </header>
+
+      <section class="corpo-materia" aria-label="Texto da reportagem">
+        <p>
+          Como funciona o suposto esquema de pirâmide da família Charles? Segundo o jornalista, tudo lembra aquela dinâmica clássica estilo <strong>Hinode</strong>, em que um quer vender para o outro, o outro quer vender para mais um e o terceiro tenta empurrar o pacote para o primeiro de novo. Especialistas em resenhas de fim de semana explicam que, nesse formato circular, quem entra primeiro sempre leva a <strong>comissão</strong> fixa garantida, enquanto o resto da turma só lucra se conseguir convencer alguém a fechar a própria venda.
+        </p>
+
+        <p>
+          De acordo com analistas do setor, a novidade da família Charles agora é tentar levar essa mesma lógica para o mercado imobiliário, usando o sonho do apartamento próprio como isca. Segundo o jornalista, a promessa começa com um papo super animador sobre pagar a <strong>primeira parcela</strong> de um apartamento e já sair recebendo uma comissão em cima da parcela seguinte, como se o imóvel se pagasse sozinho na base do entusiasmo e do grupo do WhatsApp.
+        </p>
+
+        <blockquote class="depoimento">
+          <p>
+            Cada novo participante recebe o conselho de chamar mais dois amigos para pagar a primeira parcela e destravar a comissão do apartamento — até chegar o momento em que todo mundo virou corretor, ninguém comprou apartamento nenhum e o único imóvel garantido continua sendo a sala de estar da família.
+          </p>
+        </blockquote>
+
+        <p>
+          Apesar do tom solene com que o assunto é comentado na resenha, especialistas reforçam que esquemas nesse estilo só duram enquanto alguém acredita que vai ficar rico vendendo a mesma ideia para quem já está no grupo. Segundo o jornalista, se o plano da comissão na parcela do apartamento falhar, a saída oficial é convocar todo mundo para uma nova reunião motivacional, servir um café e dizer que <q>o mercado imobiliário é assim mesmo, só exige mais mindset</q>.
+        </p>
+      </section>
+
+      <aside class="mais-comentadas" aria-labelledby="titulo-mais-comentadas">
+        <h2 id="titulo-mais-comentadas">Veja também: as mais comentadas do momento</h2>
+        <ul>
+          <li>
+            <a href="#">Especialistas explicam como pagar a primeira parcela do apartamento e receber comissão em cima da própria parcela</a>
+          </li>
+          <li>
+            <a href="#">Por que todo esquema onde um vende para o outro acaba virando a mesma história da Hinode?</a>
+          </li>
+          <li>
+            <a href="#">Entenda a matemática da família Charles: como ganhar comissão sem vender nenhum imóvel</a>
+          </li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+
+  <script src="../js/script.js"></script>
 </body>
 </html>

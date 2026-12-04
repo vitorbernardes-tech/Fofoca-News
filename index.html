@@ -4,40 +4,67 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./css/style.css">
+  <link rel="icon" href="./components/image.png" type="image/png">
   <title>Fofoca News</title>
 </head>
 <body>
 
-  <header>
-    <h1 class="logo">Fofoca News</h1>
-    <h4 class="logo">As melhores fofocas dos amigos</h4>
-  </header>
+<header class="topo-site">
+  <div class="topo-container">
+    <a href="index.html" class="logo">Fofoca News</a>
+
+    <div class="acoes-topo">
+      <button type="button" id="theme-toggle" class="btn-tema" aria-pressed="false">
+        Ativar modo escuro
+      </button>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="btn-menu"
+        aria-label="Abrir ou fechar menu de navegação"
+        aria-expanded="false"
+        aria-controls="menu-navegacao"
+      >
+        &#9776;
+      </button>
+    </div>
+
+    <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
+      <ul class="lista-nav">
+        <li><a href="./index.html">Início</a></li>
+        <li><a href="./pages/sobre.html">Sobre</a></li>
+        <li><a href="./pages/noticias.html">Notícias</a></li>
+        <li><a href="./pages/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <article class="principal">
+    <h2>Bem-vindo à Fofoca News</h2>
+    <p>Descubra as últimas notícias e revelações!</p>
+  </article>
+</main>
 
   <main>
     <article class="card">
-      <h2 class="tCard">Este será o último futebol dos amigo neste ano?</h2>
-      <p class="pCard">Após alguns meses sem futebol dos amigos, o pessoal se pergunta quanto terá um fut para fazer aquela reshena dos amigos por enquanto temos a data marcada para a reshena no final do mês, qual será o desfecho dessa história...</p>
-      <a href="./pages/futdosamigos.html" class="bCard">Saiba mais</a>
+      <h2 class="tCard">Quer acessar as notícias?</h2>
+      <p class="pCard">Clique no botão abaixo para ver as últimas notícias e revelações!</p>
+      <a href="./pages/noticias.html" class="bCard">Acessar notícias</a>
     </article>
   </main>
 
-  
-  <main>
-    <article class="card">
-      <h2 class="tCard">Esquema de pirâmide será?</h2>
-      <p class="pCard">Após anos de golpes a família Charles ataque novamente com uma possível esquema de pirâmide liderado pela irmãs de Steven, Qual  será o desfecho dessa história...</p>
-      <a href="./pages/esquema.html" class="bCard">Saiba mais</a>
-    </article>
-  </main>
+<footer class="final">
+  <a href="./index.html">Início</a>
+  <a href="./pages/sobre.html">Sobre</a>
+  <a href="./pages/contato.html">Contato</a>
+  <p>&copy; 2027 Fofoca News. Todos os direitos reservados
 
-  
-  <main>
-    <article class="card">
-      <h2 class="tCard">Como clonar cartão</h2>
-      <p class="pCard">Temos dicas valiosas para como poder clonar o cartão de crédito do seu tio ou outro parente, amigo</p>
-      <a href="./pages/clonarcartao.html" class="bCard">Saiba mais</a>
-    </article>
-  </main>
+</footer>
+
+  <script src="./js/script.js"></script>
 
 </body>
 </html>

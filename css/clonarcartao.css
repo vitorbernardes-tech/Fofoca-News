@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-decoration: none;
+}
+
+:root {
+  --bg-page: #f5f5f5;
+  --bg-surface: #ffffff;
+  --bg-callout: #f9f9f9;
+  --text-main: #222222;
+  --text-muted: #555555;
+  --border-subtle: #dddddd;
+  --accent: #d94e1f;
+  --header-bg: darkmagenta;
+  --header-text: #ffffff;
+  --btn-bg: darkorchid;
+}
+
+[data-tema="escuro"] {
+  --bg-page: #121212;
+  --bg-surface: #1e1e1e;
+  --bg-callout: #262626;
+  --text-main: #f0f0f0;
+  --text-muted: #b3b3b3;
+  --border-subtle: #333333;
+  --accent: #ff7a4d;
+  --header-bg: #4b004b;
+  --header-text: #ffffff;
+  --btn-bg: #7b2cbf;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Header e Navegação */
+.topo-site {
+  background-color: var(--header-bg);
+  color: var(--header-text);
+  padding: 15px 20px;
+}
+
+.topo-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--header-text);
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.acoes-topo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-tema,
+.btn-menu {
+  background-color: var(--btn-bg);
+  color: var(--header-text);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-menu {
+  display: none;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.lista-nav {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.lista-nav a {
+  color: var(--header-text);
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.lista-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Conteúdo principal, matéria e comentários */
+.conteudo-principal {
+  max-width: 820px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.materia,
+.secao-comentarios {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.cabecalho-materia {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.cabecalho-materia h2 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.subtitulo-materia {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.autor-materia {
+  font-style: normal;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.corpo-materia p {
+  margin-bottom: 16px;
+}
+
+.depoimento {
+  background-color: var(--bg-callout);
+  border-left: 4px solid var(--accent);
+  padding: 16px 20px;
+  border-radius: 0 8px 8px 0;
+  margin: 20px 0;
+}
+
+.mais-comentadas {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.mais-comentadas h2,
+.secao-comentarios > h2 {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+}
+
+.mais-comentadas ul {
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+a {
+  color: var(--accent);
+}
+
+.comentario {
+  padding: 14px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.comentario header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.comentario h3 {
+  font-size: 1rem;
+}
+
+time {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+/* Responsividade no celular */
+@media (max-width: 768px) {
+  .btn-menu {
+    display: inline-block;
+  }
+
+  .nav-principal {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-principal.aberto {
+    display: block;
+  }
+
+  .lista-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .lista-nav a {
+    display: block;
+    padding: 10px;
+  }
+
+  .materia,
+  .secao-comentarios {
+    padding: 20px;
+  }
+}

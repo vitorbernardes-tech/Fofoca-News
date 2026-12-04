@@ -3,17 +3,152 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="../css/style.css">
-  <title>Como clonar cartão?</title>
+  <link rel="stylesheet" href="../css/clonarcartao.css">
+  <link rel="icon" href="../components/image.png" type="image/png">
+  <title>Como clonar cartão? — Fofoca News</title>
 </head>
 <body>
 
-<header>
-<h1 class="logo">Fofoca News</h1>
-</header>
+  <header class="topo-site">
+    <div class="topo-container">
+      <a href="../index.html" class="logo">Fofoca News</a>
 
-<main></main>
+      <div class="acoes-topo">
+        <button type="button" id="botao-tema" class="btn-tema" aria-pressed="false">
+          Ativar modo escuro
+        </button>
 
+        <button
+          type="button"
+          id="botao-menu"
+          class="btn-menu"
+          aria-label="Abrir ou fechar menu"
+          aria-expanded="false"
+          aria-controls="menu-navegacao"
+        >
+          &#9776;
+        </button>
+      </div>
 
+      <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
+        <ul class="lista-nav">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../pages/sobre.html">Sobre</a></li>
+          <li><a href="../pages/noticias.html">Notícias</a></li>
+          <li><a href="../pages/contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="conteudo-principal">
+    <!-- Matéria principal -->
+    <article class="materia" aria-labelledby="titulo-noticia">
+      <header class="cabecalho-materia">
+        <h2 id="titulo-noticia">Como clonar o cartão</h2>
+        <p class="subtitulo-materia"><strong>Como clonar o cartão dos seus amigos</strong></p>
+        <address class="autor-materia">
+          Por Carlos Mendes, repórter especial de Economia e Picaretagem
+        </address>
+      </header>
+
+      <section class="corpo-materia" aria-label="Texto da reportagem">
+        <p>
+          Como você pode clonar o cartão do seu amigo de um método fácil e tals? Segundo o jornalista, tudo começa naquela conversa inocente depois do rolê, quando você olha bem sério para o seu amigo e diz: <q>Mano, lembra aquela coxinha que eu paguei pra você mês passado? Pois é, os juros correram</q>. Especialistas em amizades de longa data explicam que esse é o primeiro passo de um esquema altamente sofisticado, baseado na regra do <q>a amizade é nossa, mas o limite é seu</q>.
+        </p>
+
+        <p>
+          De acordo com analistas do setor, o objetivo principal nem sempre é comprar algo gigante, mas sim garantir o básico da sobrevivência moderna — como assinar a <strong>Netflix</strong> no plano 4K sem gastar um centavo do próprio bolso. Segundo o jornalista, o momento perfeito acontece quando o amigo está distraído reclamando da vida e solta a guarda. É nessa hora que o <strong>caloteiro</strong> profissional da turma entra com a pergunta clássica: <q>Só por curiosidade, me manda foto da frente e do verso desse seu cartão aí? É só pra eu testar uma parada na minha conta da Netflix e ver se aprova</q>.
+        </p>
+
+        <p>
+          Para entender a gravidade da situação, o repórter Carlos Mendes conversou com uma vítima que caiu no papo do famoso <strong>urubu do pix</strong> disfarçado de melhor amigo. Em seu testemunho exclusivo, <strong>Jalin Rabei</strong> contou como tudo aconteceu:
+        </p>
+
+        <blockquote class="depoimento">
+          <p>
+            Ele chegou na maior humildade dizendo que, se eu emprestasse meu cartão só para pagar uma assinatura mensal, ele ia multiplicar o valor e me devolver o dobro no Pix na sexta-feira. Já se passaram oito meses, a fatura da Netflix continua vindo no meu nome e ele ainda me bloqueou quando eu cobrei.
+          </p>
+        </blockquote>
+
+        <p>
+          Apesar do jeito sério com que o caso é tratado, os especialistas reforçam que essa "clonagem" só funciona por causa da paciência de quem confia demais. Segundo o jornalista, se o amigo descobrir que o cartão foi parar na assinatura de streaming alheia, a saída oficial do <strong>caloteiro</strong> é dizer na hora que <q>era só um teste para ver se o seu banco é seguro</q>, pagar um salgado simples e fingir que nada aconteceu.
+        </p>
+      </section>
+
+      <!-- Notícias relacionadas -->
+      <aside class="mais-comentadas" aria-labelledby="titulo-mais-comentadas">
+        <h2 id="titulo-mais-comentadas">Veja também: as mais comentadas do momento</h2>
+        <ul>
+          <li>
+            <a href="#">Especialistas revelam o segredo para usar a Netflix do amigo por três anos sem nunca pagar a fatura</a>
+          </li>
+          <li>
+            <a href="#">Estudo comprova: "Depois eu te faço o Pix" é a frase oficial de todo caloteiro de rolê</a>
+          </li>
+          <li>
+            <a href="#">Saiba como identificar se o seu amigo virou o novo gerente do urubu do pix na hora de dividir a conta</a>
+          </li>
+        </ul>
+      </aside>
+    </article>
+
+    <!-- Comentários dos leitores -->
+    <section class="secao-comentarios" aria-labelledby="titulo-comentarios">
+      <h2 id="titulo-comentarios">Comentários dos leitores</h2>
+
+      <article class="comentario">
+        <header>
+          <h3>Marcos_Sem_Limite</h3>
+          <time datetime="PT12M">há 12 minutos</time>
+        </header>
+        <p>
+          O meu amigo pediu o cartão só "pra testar uma parada na Netflix" e agora eu tô pagando até o pacote de série que eu nem assisto. O urubu do pix é real e tem nome de gente conhecida.
+        </p>
+      </article>
+
+      <article class="comentario">
+        <header>
+          <h3>Jalin_Rabei_Oficial</h3>
+          <time datetime="PT34M">há 34 minutos</time>
+        </header>
+        <p>
+          Confirmo tudo o que o repórter Carlos Mendes escreveu. Ele falou que ia multiplicar o valor no Pix na sexta-feira, já chegou sexta de três meses diferentes e nada.
+        </p>
+      </article>
+
+      <article class="comentario">
+        <header>
+          <h3>ReiDaCoxinha</h3>
+          <time datetime="PT1H">há 1 hora</time>
+        </header>
+        <p>
+          A regra do <q>depois eu te faço o Pix</q> é mais forte que qualquer contrato. Se o caloteiro fala com convicção, o saldo já era.
+        </p>
+      </article>
+
+      <article class="comentario">
+        <header>
+          <h3>AnaClara_Oculta</h3>
+          <time datetime="PT2H">há 2 horas</time>
+        </header>
+        <p>
+          Eu emprestei o cartão achando que era só uma ajudinha e agora o cara tá assistindo filme em 4K enquanto eu tô contando moeda pra comprar pão.
+        </p>
+      </article>
+
+      <article class="comentario">
+        <header>
+          <h3>PedroCaloteZero</h3>
+          <time datetime="PT3H">há 3 horas</time>
+        </header>
+        <p>
+          Matéria excelente, agora vou ali bloquear meus contatos por precaução. Segurança digital começa na lista de amigos.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <script src="../js/script.js"></script>
 </body>
 </html>

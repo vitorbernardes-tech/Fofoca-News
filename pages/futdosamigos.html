@@ -1,17 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="../css/style.css">
-  <title>Ultimo Fut dos Amigos será?</title>
+  <link rel="stylesheet" href="../css/futdosamigos.css">
+  <link rel="icon" href="../components/image.png" type="image/png">
+  <title>Último Fut dos Amigos será?</title>
 </head>
 <body>
 
-<header>
-<h1 class="logo">Fofoca News</h1>
+<header class="topo-site">
+  <div class="topo-container">
+    <a href="index.html" class="logo">Fofoca News</a>
+
+    <div class="acoes-topo">
+      <button type="button" id="theme-toggle" class="btn-tema" aria-pressed="false">
+        Ativar modo escuro
+      </button>
+
+      <button
+        type="button"
+        id="menu-toggle"
+        class="btn-menu"
+        aria-label="Abrir ou fechar menu de navegação"
+        aria-expanded="false"
+        aria-controls="menu-navegacao"
+      >
+        &#9776;
+      </button>
+    </div>
+
+    <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
+      <ul class="lista-nav">
+        <li><a href="../index.html">Início</a></li>
+        <li><a href="../pages/sobre.html">Sobre</a></li>
+        <li><a href="../pages/noticias.html">Notícias</a></li>
+        <li><a href="../pages/contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
+<main>
+  <h2 class="tCard">Este será o último futebol dos amigos neste ano?</h2>
+  <p class="descricao">Descubra tudo sobre o próximo jogo dos seus times favoritos!</p>
+</main>
+
+<script src="../js/script.js"></script>
 
 </body>
 </html>
