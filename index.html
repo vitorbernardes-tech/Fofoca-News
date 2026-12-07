@@ -5,66 +5,69 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="./css/style.css">
   <link rel="icon" href="./components/image.png" type="image/png">
-  <title>Fofoca News</title>
+  <title>Fofoca News </title>
 </head>
 <body>
+  <header class="topo-site"></header>
 
-<header class="topo-site">
-  <div class="topo-container">
-    <a href="index.html" class="logo">Fofoca News</a>
+<main class="conteudo-principal">
+    <section class="introducao-site" aria-labelledby="titulo-boas-vindas">
+      <span class="selo-plantao">EDIÇÃO DO DIA</span>
+      <h2 id="titulo-boas-vindas">Bem-vindo à Fofoca News</h2>
+      <p>
+        Aqui a resenha vira manchete. Veja um aperitivo do que está rolando antes de abrir a central completa de notícias.
+      </p>
+    </section>
 
-    <div class="acoes-topo">
-      <button type="button" id="theme-toggle" class="btn-tema" aria-pressed="false">
-        Ativar modo escuro
-      </button>
+    <section class="destaques-intro" aria-label="Prévias das matérias">
+      <article class="mini-bloco">
+        <h3>Cartão & Urubu do Pix</h3>
+        <p>
+          O clássico <q>é só pra testar na Netflix</q> e a promessa de multiplicar no Pix na sexta que nunca chega.
+        </p>
+        <a href="./pages/clonarcartao.html">Ler prévia completa</a>
+      </article>
 
-      <button
-        type="button"
-        id="menu-toggle"
-        class="btn-menu"
-        aria-label="Abrir ou fechar menu de navegação"
-        aria-expanded="false"
-        aria-controls="menu-navegacao"
-      >
-        &#9776;
-      </button>
-    </div>
+      <article class="mini-bloco">
+        <h3>Família Charles</h3>
+        <p>
+          Pagar a primeira parcela do apartamento e receber comissão vendendo um pro outro no grupo.
+        </p>
+        <a href="./pages/esquema.html">Ler prévia completa</a>
+      </article>
 
-    <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
-      <ul class="lista-nav">
-        <li><a href="./index.html">Início</a></li>
-        <li><a href="./pages/sobre.html">Sobre</a></li>
-        <li><a href="./pages/noticias.html">Notícias</a></li>
-        <li><a href="./pages/contato.html">Contato</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+      <article class="mini-bloco">
+        <h3>Fut dos Amigos</h3>
+        <p>
+          Os bastidores da pelada, desculpas de última hora e a resenha que não acaba no apito final.
+        </p>
+        <a href="./pages/futdosamigos.html">Ler prévia completa</a>
+      </article>
+    </section>
 
-<main>
-  <article class="principal">
-    <h2>Bem-vindo à Fofoca News</h2>
-    <p>Descubra as últimas notícias e revelações!</p>
-  </article>
+    <section class="card" aria-labelledby="titulo-chamada">
+      <h2 id="titulo-chamada" class="tCard">Quer acessar todas as notícias?</h2>
+      <p class="pCard">
+        Agora que você já viu o aperitivo, clique abaixo para conferir as matérias completas e as mais comentadas.
+      </p>
+      <a href="./pages/noticias.html" class="bCard">Acessar notícias</a>
+    </section>
+
+    <section class="complemento-final" aria-labelledby="titulo-complemento">
+      <h2 id="titulo-complemento">Continue navegando pelo portal</h2>
+      <p>
+        Tem alguma história absurda da turma para virar pauta ou quer saber mais sobre o projeto?
+      </p>
+      <div class="links-complemento">
+        <a href="./pages/sobre.html">Sobre o Fofoca News</a>
+        <a href="./pages/contato.html">Enviar sugestão de pauta</a>
+      </div>
+    </section>
 </main>
 
-  <main>
-    <article class="card">
-      <h2 class="tCard">Quer acessar as notícias?</h2>
-      <p class="pCard">Clique no botão abaixo para ver as últimas notícias e revelações!</p>
-      <a href="./pages/noticias.html" class="bCard">Acessar notícias</a>
-    </article>
-  </main>
+  <footer class="final"></footer>
 
-<footer class="final">
-  <a href="./index.html">Início</a>
-  <a href="./pages/sobre.html">Sobre</a>
-  <a href="./pages/contato.html">Contato</a>
-  <p>&copy; 2027 Fofoca News. Todos os direitos reservados
-
-</footer>
-
+  <!-- Na raiz (index.html) use "./js/script.js"; dentro de pages/ use "../js/script.js" -->
   <script src="./js/script.js"></script>
-
 </body>
 </html>

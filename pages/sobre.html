@@ -8,63 +8,40 @@
   <title>Fofoca News</title>
 </head>
 <body>
+<header class="topo-site"></header>
 
-<header class="topo-site">
-  <div class="topo-container">
-    <a href="index.html" class="logo">Fofoca News</a>
+<main class="conteudo-principal">
+  <section class="introducao-site" aria-labelledby="titulo-sobre">
+    <span class="selo-plantao">BASTIDORES</span>
+    <h2 id="titulo-sobre">Sobre o Fofoca News</h2>
+    <p>
+      O projeto nasceu com a proposta de unir resenha, humor e entretenimento leve, sem espalhar notícia falsa.
+    </p>
+  </section>
 
-    <div class="acoes-topo">
-      <button type="button" id="theme-toggle" class="btn-tema" aria-pressed="false">
-        Ativar modo escuro
-      </button>
+  <section class="destaques-intro" aria-label="História e criadores">
+    <article class="mini-bloco">
+      <h3>Como foi fazer o projeto</h3>
+      <p>
+        Aqui você conta os bastidores do desenvolvimento: escolher a paleta roxa/rosa/azul-violeta,
+        montar o layout em grades e cartões, puxar o header e o footer via JavaScript e ajustar o modo escuro.
+      </p>
+    </article>
 
-      <button
-        type="button"
-        id="menu-toggle"
-        class="btn-menu"
-        aria-label="Abrir ou fechar menu de navegação"
-        aria-expanded="false"
-        aria-controls="menu-navegacao"
-      >
-        &#9776;
-      </button>
-    </div>
-
-    <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
-      <ul class="lista-nav">
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="../pages/sobre.html">Sobre</a></li>
-        <li><a href="../pages/noticias.html">Notícias</a></li>
-        <li><a href="../pages/contato.html">Contato</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <article class="principal">
-    <h2>Sobre a Fofoca News</h2>
-   <p>Nosso site foi criado com ajudas de amigos e familiares, com o objetivo de fornecer informações confiáveis e atualizadas sobre os acontecimentos mais recentes.</p>
-   <p>Estamos comprometidos em oferecer uma experiência de leitura agradável e informativa, com conteúdo relevante e de qualidade.</p>
-   <p>Nosso time de jornalistas e colaboradores trabalha incansavelmente para trazer as notícias mais importantes e interessantes para você, com uma abordagem imparcial e objetiva.</p>
-   <p>Além disso, estamos sempre abertos a sugestões e feedbacks dos nossos leitores, para que possamos melhorar continuamente a nossa plataforma e atender às suas necessidades.</p>
-   <p>Obrigado por visitar a Fofoca News e esperamos que você aproveite a sua experiência em nosso site!</p>
-  </article>
+    <article class="mini-bloco">
+      <h3>Quem está por trás</h3>
+      <p>
+        Espaço para falar sobre os criadores do portal, a ideia por trás da marca e o que motivou tirar
+        esse projeto do papel.
+      </p>
+    </article>
+  </section>
 </main>
 
-  
+<footer class="final"></footer>
 
-
-<footer class="final">
-  <a href="../index.html">Início</a>
-  <a href="../pages/sobre.html">Sobre</a>
-  <a href="../pages/noticias.html">Notícias</a>
-  <a href="../pages/contato.html">Contato</a>
-  <p>&copy; 2027 Fofoca News. Todos os direitos reservados
-
-</footer>
-
-  <script src="./js/script.js"></script>
-
+  <!-- Na raiz (index.html) use "./js/script.js"; dentro de pages/ use "../js/script.js" -->
+  <script src="../js/script.js"></script>
+</body>
 </body>
 </html>
