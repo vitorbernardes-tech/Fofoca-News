@@ -7,76 +7,95 @@
 }
 
 :root {
-  --bg-page: #f5f5f5;
+  /* Paleta baseada no ícone FN: roxo, rosa e azul-violeta */
+  --cor-primaria: #7c3aed;
+  --cor-primaria-hover: #6d28d9;
+  --cor-acento-rosa: #ec4899;
+  --cor-acento-azul: #8b5cf6;
+
+  /* Variáveis usadas nos componentes (Modo Claro) */
+  --bg-pagina: #f3effb;
   --bg-surface: #ffffff;
-  --bg-callout: #f9f9f9;
-  --text-main: #222222;
-  --text-muted: #555555;
-  --border-subtle: #dddddd;
-  --accent: #d94e1f;
-  --header-bg: darkmagenta;
+  --bg-callout: #f6f0ff;
+  --texto-principal: #1e1633;
+  --text-muted: #554a70;
+  --border-subtle: #dfd3f5;
+
+  --header-bg: var(--cor-primaria);
   --header-text: #ffffff;
-  --btn-bg: darkorchid;
+  --btn-bg: var(--cor-primaria-hover);
+  --accent: var(--cor-acento-rosa);
 }
 
-[data-tema="escuro"] {
-  --bg-page: #121212;
-  --bg-surface: #1e1e1e;
-  --bg-callout: #262626;
-  --text-main: #f0f0f0;
-  --text-muted: #b3b3b3;
-  --border-subtle: #333333;
-  --accent: #ff7a4d;
-  --header-bg: #4b004b;
+html[data-tema="escuro"] {
+  --cor-primaria: #9d5cff;
+  --cor-primaria-hover: #8544e8;
+  --cor-acento-rosa: #f472b6;
+  --cor-acento-azul: #a78bfa;
+
+  /* Variáveis usadas nos componentes (Modo Escuro) */
+  --bg-pagina: #140f21;
+  --bg-surface: #1f1830;
+  --bg-callout: #281e3d;
+  --texto-principal: #f5f2fc;
+  --text-muted: #b8aed1;
+  --border-subtle: #352952;
+
+  --header-bg: #5b21b6;
   --header-text: #ffffff;
-  --btn-bg: #7b2cbf;
+  --btn-bg: var(--cor-primaria);
+  --accent: var(--cor-acento-rosa);
 }
 
 body {
-  background-color: var(--bg-page);
-  color: var(--text-main);
-  line-height: 1.6;
+  background-color: var(--bg-pagina);
+  color: var(--texto-principal);
+  line-height: 1.5;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* Header e Navegação */
+/* Header semântico direto (sem divs extras) */
 .topo-site {
   background-color: var(--header-bg);
   color: var(--header-text);
-  padding: 15px 20px;
-}
-
-.topo-container {
-  max-width: 1000px;
-  margin: 0 auto;
+  padding: 15px 24px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
 }
 
 .logo {
   color: var(--header-text);
   font-size: 1.5rem;
   font-weight: bold;
+  margin-right: auto;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
-.acoes-topo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+.logo:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
 }
 
 .btn-tema,
 .btn-menu {
   background-color: var(--btn-bg);
   color: var(--header-text);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 5px;
-  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 6px;
+  padding: 8px 14px;
   cursor: pointer;
   font-size: 0.95rem;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-tema:hover,
+.btn-menu:hover {
+  transform: scale(1.04);
+  background-color: var(--cor-acento-azul);
 }
 
 .btn-menu {
@@ -89,17 +108,21 @@ body {
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
 }
 
 .lista-nav a {
   color: var(--header-text);
-  padding: 6px 10px;
-  border-radius: 4px;
+  font-size: 1rem;
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .lista-nav a:hover {
-  background-color: rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.18);
+  transform: scale(1.04);
 }
 
 /* Conteúdo principal, matéria e comentários */
@@ -199,7 +222,53 @@ time {
   font-size: 0.85rem;
 }
 
-/* Responsividade no celular */
+.final {
+  background-color: var(--bg-surface);
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 40px;
+  padding: 24px 40px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo-rodape {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  justify-self: start;
+}
+
+.final nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 24px;
+}
+
+.final nav a {
+  color: var(--text-muted);
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.final nav a:hover {
+  color: var(--cor-acento-rosa);
+  transform: scale(1.04);
+}
+
+.final p {
+  grid-column: 1 / -1;
+  text-align: center;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 16px;
+  margin-top: 4px;
+}
+
+/* Responsividade no celular (menu hambúrguer) */
 @media (max-width: 768px) {
   .btn-menu {
     display: inline-block;
@@ -227,8 +296,17 @@ time {
     padding: 10px;
   }
 
-  .materia,
-  .secao-comentarios {
-    padding: 20px;
+  .final {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding: 24px 20px;
+  }
+
+  .logo-rodape {
+    justify-self: center;
+  }
+
+  .final nav {
+    justify-content: center;
   }
 }
