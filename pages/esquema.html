@@ -4,56 +4,38 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/esquema.css">
   <link rel="icon" href="../components/image.png" type="image/png">
-  <title>Esquema de pirâmide da família Charles — Fofoca News</title>
+  <title>Esquema de pirâmide da família Charles | Fofoca News</title>
 </head>
 <body>
 
-  <header class="topo-site">
-    <div class="topo-container">
-      <a href="../index.html" class="logo">Fofoca News</a>
+  <header class="topo-site"></header>
 
-      <div class="acoes-topo">
-        <button type="button" id="botao-tema" class="btn-tema" aria-pressed="false">
-          Ativar modo escuro
-        </button>
+  <main class="conteudo-principal" data-materia="piramide">
+    <section class="introducao-site" aria-label="Chamada da reportagem">
+      <span class="selo-plantao">PLANTÃO ECONÔMICO</span>
+      <h1 class="titulo-pagina">Esquema de pirâmide da família Charles</h1>
+      <p class="subtitulo-pagina">
+        Novo golpe imobiliário promete comissão na parcela do apartamento e faz um vender para o outro.
+      </p>
+    </section>
 
-        <button
-          type="button"
-          id="botao-menu"
-          class="btn-menu"
-          aria-label="Abrir ou fechar menu"
-          aria-expanded="false"
-          aria-controls="menu-navegacao"
-        >
-          ☰
-        </button>
-      </div>
-
-      <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
-        <ul class="lista-nav">
-          <li><a href="../index.html">Início</a></li>
-          <li><a href="../pages/sobre.html">Sobre</a></li>
-          <li><a href="../pages/noticias.html">Notícias</a></li>
-          <li><a href="../pages/contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main class="conteudo-principal">
-    <article class="materia" aria-labelledby="titulo-noticia">
-      <header class="cabecalho-materia">
-        <h2 id="titulo-noticia">Esquema de pirâmide da família Charles</h2>
-        <p class="subtitulo-materia">
-          <strong>Novo golpe imobiliário promete comissão na parcela do apartamento e faz um vender para o outro</strong>
+    <article class="card-destaque-central" aria-labelledby="titulo-noticia">
+      <header class="cabecalho-noticia">
+        <p class="meta-noticia">
+          <span class="badge-categoria">Economia & Picaretagem</span>
+          <time class="data-noticia">Edição especial • Fofoca News</time>
         </p>
-        <address class="autor-materia">
+        <h2 id="titulo-noticia" class="titulo-noticia">
+          Comissão na parcela do apartamento: o ciclo infinito que ninguém comprou
+        </h2>
+        <address class="autor-noticia">
           Por Carlos Mendes, repórter especial de Economia e Picaretagem
         </address>
       </header>
 
-      <section class="corpo-materia" aria-label="Texto da reportagem">
+      <section aria-label="Texto da reportagem">
         <p>
           Como funciona o suposto esquema de pirâmide da família Charles? Segundo o jornalista, tudo lembra aquela dinâmica clássica estilo <strong>Hinode</strong>, em que um quer vender para o outro, o outro quer vender para mais um e o terceiro tenta empurrar o pacote para o primeiro de novo. Especialistas em resenhas de fim de semana explicam que, nesse formato circular, quem entra primeiro sempre leva a <strong>comissão</strong> fixa garantida, enquanto o resto da turma só lucra se conseguir convencer alguém a fechar a própria venda.
         </p>
@@ -73,26 +55,83 @@
         </p>
       </section>
 
-      <aside class="mais-comentadas" aria-labelledby="titulo-mais-comentadas">
-        <h2 id="titulo-mais-comentadas">Veja também: as mais comentadas do momento</h2>
-        <ul>
-          <li>
-            <a href="#">Especialistas explicam como pagar a primeira parcela do apartamento e receber comissão em cima da própria parcela</a>
-          </li>
-          <li>
-            <a href="#">Por que todo esquema onde um vende para o outro acaba virando a mesma história da Hinode?</a>
-          </li>
-          <li>
-            <a href="#">Entenda a matemática da família Charles: como ganhar comissão sem vender nenhum imóvel</a>
-          </li>
-        </ul>
+      <aside class="box-curiosidade" aria-label="Curiosidade sobre o esquema">
+        <h3>Curiosidade: a matemática da sala de estar</h3>
+        <p>
+          No papel, basta convidar dois conhecidos para destravar a comissão do próximo boleto; na prática, quando todo mundo no grupo já é "investidor fundador", sobra apenas a mesma planilha circular e o café requentado da reunião de domingo.
+        </p>
       </aside>
+
+      <section class="bloco-comentarios" aria-label="Comentários dos leitores">
+        <h3 class="subtitulo-secao">Comentários da resenha</h3>
+
+        <article class="comentario-item">
+          <h4>Investidor do Zap <time>• há 19 min</time></h4>
+          <p>Entrei achando que ia quitar o apê com duas indicações e agora tô vendendo cota pro meu primo.</p>
+        </article>
+
+        <article class="comentario-item">
+          <h4>Fiscal de Mindset <time>• há 45 min</time></h4>
+          <p>Não é pirâmide, é um condomínio horizontal de confiança mútua.</p>
+        </article>
+
+        <form class="form-comentario" action="#" method="post">
+          <label for="comentario-piramide">Deixe sua fofoca nos comentários</label>
+          <textarea id="comentario-piramide" rows="3" placeholder="Qual foi a promessa mais absurda da reunião?"></textarea>
+          <button type="submit" class="btn-comentar">Publicar comentário</button>
+        </form>
+      </section>
     </article>
+
+    <section class="grade-mini-cards" aria-label="Pontos-chave do esquema">
+      <article class="mini-card">
+        <h3>Mecânica circular</h3>
+        <p>Um tenta vender para o outro até o ciclo voltar para quem abriu o grupo.</p>
+      </article>
+
+      <article class="mini-card">
+        <h3>Isca imobiliária</h3>
+        <p>Promessa de comissão na parcela seguinte sem entrega de chave ou escritura.</p>
+      </article>
+
+      <article class="mini-card">
+        <h3>Plano de contingência</h3>
+        <p>Nova palestra motivacional, café na jarra e discurso de mindset.</p>
+      </article>
+    </section>
+
+    <aside class="painel-mais-comentadas" aria-label="Mais comentadas no momento">
+      <header class="cabecalho-painel">
+        <span class="selo-tendencia">EM ALTA</span>
+        <h2>Mais comentadas no momento</h2>
+      </header>
+
+      <ol class="lista-mais-comentadas">
+        <li>
+          <a href="clonarcartao.html">
+            <strong>Como clonar cartão</strong>
+            <span>Especialistas explicam o tutorial fictício da resenha</span>
+          </a>
+        </li>
+        <li>
+          <a href="esquema.html">
+            <strong>Esquema de pirâmide (Família Charles)</strong>
+            <span>Como ganhar comissão sem vender nenhum imóvel</span>
+          </a>
+        </li>
+        <li>
+          <a href="futdosamigos.html">
+            <strong>Fut dos amigos</strong>
+            <span>Sintético sem juiz e boletim médico lotado</span>
+          </a>
+        </li>
+      </ol>
+    </aside>
   </main>
 
-<footer class="final"></footer>
+  <footer class="final"></footer>
 
   <script src="../js/script.js"></script>
-  
+
 </body>
 </html>
