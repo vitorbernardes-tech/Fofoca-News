@@ -174,3 +174,16 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="noticias"] .card-notic
     justify-content: center;
   }
 }
+
+footer {
+  padding: 2.5rem 2rem; /* Mais altura/respiro */
+}
+
+footer a,
+footer nav a {
+  font-size: 1.05rem; /* Aumenta o tamanho dos links (Início, Sobre, Notícias, Contato) */
+}
+
+footer p {
+  font-size: 0.95rem; /* Aumenta o texto de copyright */
+}

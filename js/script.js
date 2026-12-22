@@ -76,7 +76,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (botaoTema) {
       botaoTema.textContent = ehEscuro
-        ? "☀︎︎"
+        ? "☼"
         : "⏾";
       botaoTema.setAttribute("aria-pressed", String(ehEscuro));
     }
