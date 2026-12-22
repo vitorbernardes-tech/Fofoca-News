@@ -6,6 +6,7 @@
   text-decoration: none;
 }
 
+
 .conteudo-principal[data-materia="piramide"] {
   --destaque-materia: #d97706;
   --destaque-materia-bg: #fff8eb;

@@ -318,7 +318,6 @@ address {
   color: var(--text-muted);
 }
 
-/* Rodapé */
 .final {
   background-color: var(--bg-surface);
   border-top: 1px solid var(--border-subtle);

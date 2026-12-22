@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <a href="${prefixo}/index.html" class="logo">Fofoca News</a>
 
       <button type="button" id="botao-tema" class="btn-tema" aria-pressed="false">
-        Ativar modo escuro
+        ◑
       </button>
 
       <button
@@ -76,8 +76,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (botaoTema) {
       botaoTema.textContent = ehEscuro
-        ? "Desativar modo escuro"
-        : "Ativar modo escuro";
+        ? "☀︎︎"
+        : "⏾";
       botaoTema.setAttribute("aria-pressed", String(ehEscuro));
     }
 

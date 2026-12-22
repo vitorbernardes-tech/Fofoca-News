@@ -3,45 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/sobre.css">
   <link rel="icon" href="../components/image.png" type="image/png">
-  <title>Fofoca News</title>
+  <title>Sobre | Fofoca News</title>
 </head>
 <body>
-<header class="topo-site"></header>
 
-<main class="conteudo-principal">
-  <section class="introducao-site" aria-labelledby="titulo-sobre">
-    <span class="selo-plantao">BASTIDORES</span>
-    <h2 id="titulo-sobre">Sobre o Fofoca News</h2>
-    <p>
-      O projeto nasceu com a proposta de unir resenha, humor e entretenimento leve, sem espalhar notícia falsa.
-    </p>
-  </section>
+  <header class="topo-site"></header>
 
-  <section class="destaques-intro" aria-label="História e criadores">
-    <article class="mini-bloco">
-      <h3>Como foi fazer o projeto ?</h3>
-      <p>
-        Aqui você conta os bastidores do desenvolvimento: escolher a paleta roxa/rosa/azul-violeta,
-        montar o layout em grades e cartões, puxar o header e o footer via JavaScript e ajustar o modo escuro.
+  <main class="conteudo-principal" data-pagina="sobre">
+    <section class="introducao-sobre" aria-labelledby="titulo-sobre">
+      <span class="selo-plantao">BASTIDORES</span>
+      <h1 id="titulo-sobre" class="titulo-pagina">Sobre o Fofoca News</h1>
+      <p class="subtitulo-pagina">
+        O portal nasceu com a proposta de unir resenha, humor e entretenimento leve em formato de jornal fictício — sem espalhar notícia falsa e sem perder o espírito de grupo de amigos.
       </p>
-    </article>
+    </section>
 
-    <article class="mini-bloco">
-      <h3>Quem está por trás ?</h3>
-      <p>
-        Espaço para falar sobre os criadores do portal, a ideia por trás da marca e o que motivou tirar
-        esse projeto do papel.
-      </p>
-    </article>
-  </section>
-</main>
+    <section class="grade-sobre" aria-label="História e bastidores do portal">
+      <article class="card-sobre">
+        <h2>Como foi fazer o projeto?</h2>
+        <p>
+          O <strong>Fofoca News</strong> foi construído do zero com HTML5 semântico (evitando excesso de <code>div</code>), CSS modular com uma folha de estilo exclusiva para cada página e JavaScript para injetar o cabeçalho e o rodapé dinamicamente.
+        </p>
+        <p>
+          Além da paleta roxa, rosa e azul-violeta com suporte a modo escuro, cada reportagem ganhou identidade visual própria via <code>data-materia</code>, cards de destaque, caixas de curiosidade e ranking com numeração automática via CSS counters.
+        </p>
+      </article>
 
- <footer class="final"></footer>
+      <article class="card-sobre">
+        <h2>Quem está por trás?</h2>
+        <p>
+          Desenvolvido por <strong>Vitor de Castro Bernardes</strong> como projeto de portfólio front-end, o site transforma histórias do cotidiano — do sintético sem juiz aos golpes fictícios da resenha — em páginas interativas, responsivas e fáceis de navegar.
+        </p>
+        <p>
+          A ideia central é praticar organização de código, acessibilidade com <code>aria-label</code> e design consistente tanto no computador quanto no celular.
+        </p>
+      </article>
+    </section>
 
- <script src="../js/script.js"></script>
+    <section class="bloco-stack" aria-labelledby="titulo-stack">
+      <h2 id="titulo-stack">O que foi usado na construção</h2>
+      <ul class="lista-stack">
+        <li>
+          <strong>HTML5 Semântico</strong>
+          <span>Estrutura limpa com <code>main</code>, <code>article</code>, <code>section</code>, <code>aside</code> e atributos ARIA.</span>
+        </li>
+        <li>
+          <strong>CSS3 Modular</strong>
+          <span>Variáveis globais, modo claro/escuro, Grid, Flexbox e estilo exclusivo por página.</span>
+        </li>
+        <li>
+          <strong>JavaScript</strong>
+          <span>Injeção centralizada de header/footer, alternância de tema e menu responsivo.</span>
+        </li>
+      </ul>
+    </section>
 
-</body>
+    <aside class="atalho-final" aria-label="Próximos passos no portal">
+      <h2>Quer conferir o resultado na prática?</h2>
+      <p>Explore as três reportagens principais ou mande uma pauta fictícia pela página de contato.</p>
+      <nav class="links-atalho" aria-label="Links rápidos">
+        <a href="noticias.html" class="bCard">Ver notícias</a>
+        <a href="contato.html" class="btn-secundario">Falar com a redação</a>
+      </nav>
+    </aside>
+  </main>
+
+  <footer class="final"></footer>
+
+  <script src="../js/script.js"></script>
+
 </body>
 </html>

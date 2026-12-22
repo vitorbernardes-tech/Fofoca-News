@@ -3,45 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/clonarcartao.css">
   <link rel="icon" href="../components/image.png" type="image/png">
   <title>Como clonar cartão? — Fofoca News</title>
 </head>
 <body>
 
-  <header class="topo-site">
-    <div class="topo-container">
-      <a href="../index.html" class="logo">Fofoca News</a>
+  <header class="topo-site"></header>
 
-      <div class="acoes-topo">
-        <button type="button" id="botao-tema" class="btn-tema" aria-pressed="false">
-          Ativar modo escuro
-        </button>
-
-        <button
-          type="button"
-          id="botao-menu"
-          class="btn-menu"
-          aria-label="Abrir ou fechar menu"
-          aria-expanded="false"
-          aria-controls="menu-navegacao"
-        >
-          &#9776;
-        </button>
-      </div>
-
-      <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
-        <ul class="lista-nav">
-          <li><a href="../index.html">Início</a></li>
-          <li><a href="../pages/sobre.html">Sobre</a></li>
-          <li><a href="../pages/noticias.html">Notícias</a></li>
-          <li><a href="../pages/contato.html">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main class="conteudo-principal">
+<main class="conteudo-principal" data-materia="cartao">
     <!-- Matéria principal -->
     <article class="materia" aria-labelledby="titulo-noticia">
       <header class="cabecalho-materia">
@@ -78,18 +49,27 @@
 
       <!-- Notícias relacionadas -->
       <aside class="mais-comentadas" aria-labelledby="titulo-mais-comentadas">
-        <h2 id="titulo-mais-comentadas">Veja também: as mais comentadas do momento</h2>
-        <ul>
-          <li>
-            <a href="#">Especialistas revelam o segredo para usar a Netflix do amigo por três anos sem nunca pagar a fatura</a>
-          </li>
-          <li>
-            <a href="#">Estudo comprova: "Depois eu te faço o Pix" é a frase oficial de todo caloteiro de rolê</a>
-          </li>
-          <li>
-            <a href="#">Saiba como identificar se o seu amigo virou o novo gerente do urubu do pix na hora de dividir a conta</a>
-          </li>
-        </ul>
+  <h2 id="titulo-mais-comentadas">Veja também: as mais comentadas do momento</h2>
+  <ul>
+    <li>
+      <a href="esquema.html">
+        <strong>Esquema de pirâmide da família Charles</strong>
+        <span>Novo golpe imobiliário promete comissão na parcela do apartamento e faz um vender para o outro.</span>
+      </a>
+    </li>
+    <li>
+      <a href="clonarcartao.html">
+        <strong>Como clonar cartão</strong>
+        <span>A regra clássica do "a amizade é nossa, mas o limite é seu": um tutorial fictício para pagar a Netflix no cartão alheio.</span>
+      </a>
+    </li>
+    <li>
+      <a href="futdosamigos.html">
+        <strong>Fut dos amigos</strong>
+        <span>Sintético 5x5 sem juiz, sem VAR e com o departamento médico lotado — mais desfalques que passes certos.</span>
+      </a>
+    </li>
+  </ul>
       </aside>
     </article>
 

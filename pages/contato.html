@@ -3,78 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/contato.css">
   <link rel="icon" href="../components/image.png" type="image/png">
-  <title>Fofoca News</title>
+  <title>Contato | Fofoca News</title>
 </head>
 <body>
 
-<header class="topo-site">
-  <div class="topo-container">
-    <a href="../index.html" class="logo">Fofoca News</a>
+  <header class="topo-site"></header>
 
-    <div class="acoes-topo">
-      <button type="button" id="theme-toggle" class="btn-tema" aria-pressed="false">
-        Ativar modo escuro
-      </button>
+  <main class="conteudo-principal" data-pagina="contato">
+    <section class="introducao-contato" aria-label="Apresentacao do contato">
+      <span class="selo-plantao">PLANTAO DA REDAO</span>
+      <h1 class="titulo-pagina">Fale com o Fofoca News</h1>
+      <p class="subtitulo-pagina">
+        Mande sugestoes de pauta, denuncias de resenha, convites para o DM ou duvidas sobre o portal.
+      </p>
+    </section>
 
-      <button
-        type="button"
-        id="menu-toggle"
-        class="btn-menu"
-        aria-label="Abrir ou fechar menu de navegação"
-        aria-expanded="false"
-        aria-controls="menu-navegacao"
-      >
-        &#9776;
-      </button>
-    </div>
+    <section class="grade-contato" aria-label="Canais e formulario">
+      <article class="card-canais">
+        <h2>Canais oficiais</h2>
+        <p class="texto-apoio">Escolha o canal mais rapido para falar com a nossa equipe.</p>
 
-    <nav id="menu-navegacao" class="nav-principal" aria-label="Navegação principal">
-      <ul class="lista-nav">
-        <li><a href="../index.html">Início</a></li>
-        <li><a href="../pages/sobre.html">Sobre</a></li>
-        <li><a href="../pages/noticias.html">Notícias</a></li>
-        <li><a href="../pages/contato.html">Contato</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
+        <dl class="lista-canais">
+          <div>
+            <dt>Telefone / WhatsApp</dt>
+            <dd>(00) 1234-5678</dd>
+          </div>
+          <div>
+            <dt>E-mail da redacao</dt>
+            <dd><a href="mailto:contato@fofocanews.com">contato@fofocanews.com</a></dd>
+          </div>
+          <div>
+            <dt>Pautas e fofocas</dt>
+            <dd>pautas@fofocanews.com</dd>
+          </div>
+          <div>
+            <dt>Base operacional</dt>
+            <dd>Sao Paulo, SP — Brasil</dd>
+          </div>
+          <div>
+            <dt>Horario de plantao</dt>
+            <dd>Seg a Sex, 9h as 18h (e domingos as 15h no DM do fut)</dd>
+          </div>
+        </dl>
 
-<main>
-  <article class="contato">
-    <h2>Contato</h2>
-    <p>Entre em contato conosco!</p>
-    <p>Telefone: (00) 1234-5678</p>
-    <p>Email: contato@fofocanews.com</p>
-  </article>
-</main>
+        <nav class="redes-contato" aria-label="Redes do portal">
+          <a href="https://github.com/vitorbernardes-tech" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="sobre.html">Sobre o projeto</a>
+        </nav>
+      </article>
 
-  <main>
-    <article class="card">
-      <h2 class="tCard">Quer acessar as notícias?</h2>
-      <p class="pCard">Clique no botão abaixo para ver as últimas notícias e revelações!</p>
-      <a href="../pages/noticias.html" class="bCard">Acessar notícias</a>
-    </article>
+      <section class="card-formulario" aria-labelledby="titulo-form-contato">
+        <h2 id="titulo-form-contato">Enviar mensagem ou pauta</h2>
+        <p class="texto-apoio">Tem alguma historia digna de capa? Deixe os detalhes abaixo.</p>
+
+        <form class="form-contato" action="#" method="post">
+          <label for="nome-contato">Seu nome ou apelido</label>
+          <input id="nome-contato" name="nome" type="text" placeholder="Ex.: Artilheiro do Estaleiro" required>
+
+          <label for="email-contato">E-mail para retorno</label>
+          <input id="email-contato" name="email" type="email" placeholder="voce@exemplo.com" required>
+
+          <label for="assunto-contato">Assunto</label>
+          <select id="assunto-contato" name="assunto">
+            <option value="pauta">Sugestao de pauta / fofoca</option>
+            <option value="correcao">Correção ou direito de resposta</option>
+            <option value="parceria">Parceria e portfolio</option>
+            <option value="outro">Outros assuntos</option>
+          </select>
+
+          <label for="mensagem-contato">Mensagem</label>
+          <textarea id="mensagem-contato" name="mensagem" rows="4" placeholder="Conta o que aconteceu sem esconder o placar..." required></textarea>
+
+          <button type="submit" class="btn-enviar-contato">Enviar para a redacao</button>
+        </form>
+      </section>
+    </section>
+
+    <aside class="atalho-noticias" aria-label="Ir para as noticias">
+      <h2>Quer acessar as noticias?</h2>
+      <p>Veja as ultimas revelacoes, boletins do DM e resenhas completas do portal.</p>
+      <a href="noticias.html" class="bCard">Acessar noticias</a>
+    </aside>
   </main>
 
-  <main>
-    <article class="card">
-      <h2 class="tCard">Quer entrar em contato?</h2>
-      <p class="pCard">Clique no botão abaixo para entrar em contato com a nossa equipe!</p>
-      <a href="../pages/contato.html" class="bCard">Entrar em contato</a>
-    </article>
-  </main>
-
-
-<footer class="final">
-  <a href="../index.html">Início</a>
-  <a href="../pages/sobre.html">Sobre</a>
-  <a href="../pages/noticias.html">Notícias</a>
-  <a href="../pages/contato.html">Contato</a>
-  <p>&copy; 2027 Fofoca News. Todos os direitos reservados
-
-</footer>
+  <footer class="final"></footer>
 
   <script src="../js/script.js"></script>
 
