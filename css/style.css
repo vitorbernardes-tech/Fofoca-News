@@ -7,13 +7,11 @@
 }
 
 :root {
-  /* Paleta baseada no ícone FN: roxo, rosa e azul-violeta */
   --cor-primaria: #7c3aed;
   --cor-primaria-hover: #6d28d9;
   --cor-acento-rosa: #ec4899;
   --cor-acento-azul: #8b5cf6;
 
-  /* Variáveis usadas nos componentes (Modo Claro) */
   --bg-pagina: #f3effb;
   --bg-surface: #ffffff;
   --bg-callout: #f6f0ff;
@@ -33,7 +31,6 @@ html[data-tema="escuro"] {
   --cor-acento-rosa: #f472b6;
   --cor-acento-azul: #a78bfa;
 
-  /* Variáveis usadas nos componentes (Modo Escuro) */
   --bg-pagina: #140f21;
   --bg-surface: #1f1830;
   --bg-callout: #281e3d;
@@ -54,7 +51,6 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* Header semântico direto (sem divs extras) */
 .topo-site {
   background-color: var(--header-bg);
   color: var(--header-text);
@@ -125,7 +121,6 @@ body {
   transform: scale(1.04);
 }
 
-/* Container centralizado do conteúdo principal */
 .conteudo-principal {
   max-width: 960px;
   margin: 32px auto;
@@ -135,7 +130,6 @@ body {
   gap: 24px;
 }
 
-/* Bloco de boas-vindas (Hero) */
 .introducao-site {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -169,7 +163,6 @@ body {
   margin: 0 auto;
 }
 
-/* Grade de 3 cards prévios */
 .destaques-intro {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -218,7 +211,6 @@ body {
   transform: scale(1.04);
 }
 
-/* Card de chamada principal */
 .card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -257,7 +249,6 @@ body {
   transform: scale(1.05);
 }
 
-/* Bloco final antes do rodapé */
 .complemento-final {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -300,7 +291,6 @@ body {
   transform: scale(1.04);
 }
 
-/* Demais elementos semânticos (páginas de notícia) */
 blockquote {
   background-color: var(--bg-callout);
   border-left: 4px solid var(--cor-acento-azul);
@@ -364,7 +354,6 @@ address {
   margin-top: 4px;
 }
 
-/* Responsividade no celular (menu hambúrguer) */
 @media (max-width: 768px) {
   .btn-menu {
     display: inline-block;

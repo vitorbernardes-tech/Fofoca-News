@@ -9,7 +9,6 @@
   gap: 24px;
 }
 
-/* Cabecalho da pagina */
 .conteudo-principal[data-pagina="contato"] .introducao-contato {
   background: linear-gradient(
     120deg,
@@ -36,7 +35,6 @@
   margin: 0 auto;
 }
 
-/* Grade de canais + formulario */
 .conteudo-principal[data-pagina="contato"] .grade-contato {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -123,7 +121,6 @@
   color: #ffffff;
 }
 
-/* Formulario */
 .conteudo-principal[data-pagina="contato"] .form-contato {
   display: flex;
   flex-direction: column;
@@ -170,7 +167,6 @@
   opacity: 0.94;
 }
 
-/* Faixa final para noticias */
 .conteudo-principal[data-pagina="contato"] .atalho-noticias {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);

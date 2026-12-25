@@ -12,6 +12,7 @@
   --destaque-cartao-bg: #fdf2f8;
   --borda-cartao: #fbcfe8;
   --sombra-cartao: 0 12px 30px rgba(219, 39, 119, 0.1);
+
   max-width: 900px;
   margin: 32px auto;
   padding: 24px;
@@ -35,7 +36,47 @@ html[data-tema="escuro"] .conteudo-principal[data-materia="cartao"] {
   --sombra-cartao: 0 14px 32px rgba(0, 0, 0, 0.4);
 }
 
-/* Card principal da matéria */
+.conteudo-principal[data-materia="cartao"] .introducao-site {
+  background: linear-gradient(
+    135deg,
+    var(--bg-surface) 52%,
+    var(--destaque-cartao-bg) 100%
+  );
+  border: 1px solid var(--borda-cartao);
+  border-left: 6px solid var(--destaque-cartao);
+  border-radius: 14px;
+  padding: 28px 26px;
+  text-align: center;
+  box-shadow: var(--sombra-cartao);
+}
+
+.conteudo-principal[data-materia="cartao"] .selo-plantao {
+  display: inline-block;
+  background-color: var(--destaque-cartao);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.conteudo-principal[data-materia="cartao"] .titulo-pagina {
+  font-size: 2rem;
+  line-height: 1.2;
+  color: var(--texto-principal);
+  margin-bottom: 8px;
+}
+
+.conteudo-principal[data-materia="cartao"] .subtitulo-pagina {
+  color: var(--text-muted);
+  font-size: 1.06rem;
+  max-width: 62ch;
+  margin: 0 auto;
+}
+
 .conteudo-principal[data-materia="cartao"] .materia {
   background-color: var(--bg-surface);
   border: 1px solid var(--borda-cartao);
@@ -71,7 +112,6 @@ html[data-tema="escuro"] .conteudo-principal[data-materia="cartao"] {
   font-weight: bold;
 }
 
-/* Corpo da reportagem */
 .conteudo-principal[data-materia="cartao"] .corpo-materia p {
   font-size: 1.05rem;
   line-height: 1.72;
@@ -82,7 +122,6 @@ html[data-tema="escuro"] .conteudo-principal[data-materia="cartao"] {
   color: var(--destaque-cartao);
 }
 
-/* Depoimento exclusivo de Jalin Rabei */
 .conteudo-principal[data-materia="cartao"] .depoimento {
   position: relative;
   background-color: var(--destaque-cartao-bg);
@@ -110,52 +149,81 @@ html[data-tema="escuro"] .conteudo-principal[data-materia="cartao"] {
   color: var(--texto-principal);
 }
 
-/* Bloco "Veja também: as mais comentadas do momento" */
-.conteudo-principal[data-materia="cartao"] .mais-comentadas {
-  margin-top: 28px;
-  padding-top: 20px;
-  border-top: 1px dashed var(--borda-cartao);
+.conteudo-principal[data-materia="cartao"] .painel-mais-comentadas {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--borda-cartao);
+  border-top: 4px solid var(--destaque-cartao-secundario);
+  border-radius: 14px;
+  padding: 24px 26px;
+  box-shadow: var(--sombra-cartao);
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas h2 {
+.conteudo-principal[data-materia="cartao"] .cabecalho-painel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.conteudo-principal[data-materia="cartao"] .selo-tendencia {
+  background-color: var(--destaque-cartao);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.05rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.conteudo-principal[data-materia="cartao"] .painel-mais-comentadas h2 {
   font-size: 1.25rem;
   color: var(--destaque-cartao-secundario);
-  margin-bottom: 14px;
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas ul {
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas {
   list-style: none;
+  counter-reset: ranking;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 12px;
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas li {
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas li {
+  counter-increment: ranking;
+}
+
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas a {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  height: 100%;
+  padding: 14px 16px;
+  border-radius: 10px;
   background-color: var(--destaque-cartao-bg);
   border: 1px solid var(--borda-cartao);
-  border-radius: 10px;
-  padding: 14px 16px;
+  color: var(--texto-principal);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas li:hover {
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas a::before {
+  content: counter(ranking) ". ";
+  color: var(--destaque-cartao);
+  font-weight: bold;
+}
+
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas a:hover {
   transform: translateY(-2px);
   border-color: var(--destaque-cartao);
+  text-decoration: none;
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas a {
-  color: var(--texto-principal);
-  font-weight: bold;
-  font-size: 0.95rem;
-  line-height: 1.4;
+.conteudo-principal[data-materia="cartao"] .lista-mais-comentadas span {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 
-.conteudo-principal[data-materia="cartao"] .mais-comentadas a:hover {
-  color: var(--destaque-cartao);
-  text-decoration: underline;
-}
-
-/* Seção de comentários dos leitores */
 .conteudo-principal[data-materia="cartao"] .secao-comentarios {
   background-color: var(--bg-surface);
   border: 1px solid var(--borda-cartao);
@@ -217,13 +285,19 @@ html[data-tema="escuro"] .conteudo-principal[data-materia="cartao"] {
     padding: 16px;
   }
 
-  .conteudo-principal[data-materia="cartao"] .materia,
-  .conteudo-principal[data-materia="cartao"] .secao-comentarios {
-    padding: 20px;
+  .conteudo-principal[data-materia="cartao"] .introducao-site {
+    padding: 22px 18px;
   }
 
+  .conteudo-principal[data-materia="cartao"] .titulo-pagina,
   .conteudo-principal[data-materia="cartao"] .cabecalho-materia h2 {
     font-size: 1.55rem;
+  }
+
+  .conteudo-principal[data-materia="cartao"] .materia,
+  .conteudo-principal[data-materia="cartao"] .painel-mais-comentadas,
+  .conteudo-principal[data-materia="cartao"] .secao-comentarios {
+    padding: 20px;
   }
 
   .conteudo-principal[data-materia="cartao"] .depoimento {

@@ -5,7 +5,6 @@ document.addEventListener("DOMContentLoaded", () => {
   const header = document.querySelector("header.topo-site");
   const footer = document.querySelector("footer.final");
 
-  // 1. Injeta o header
   if (header) {
     header.innerHTML = `
       <a href="${prefixo}/index.html" class="logo">Fofoca News</a>
@@ -36,7 +35,6 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  // 2. Injeta o footer
   if (footer) {
     footer.innerHTML = `
       <img src="${prefixo}/components/image.png" alt="Logo do Fofoca News" class="logo-rodape">
@@ -50,7 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
     `;
   }
 
-  // 3. Modo escuro (sincronizado com o botão já criado)
   const botaoTema = document.getElementById("botao-tema");
   const elementoRaiz = document.documentElement;
   const CHAVE_TEMA = "tema-do-site";
@@ -76,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (botaoTema) {
       botaoTema.textContent = ehEscuro
-        ? "☼"
+        ? "☀ "
         : "⏾";
       botaoTema.setAttribute("aria-pressed", String(ehEscuro));
     }
@@ -93,7 +90,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 4. Menu hambúrguer no mobile
   const botaoMenu = document.getElementById("botao-menu");
   const menuNavegacao = document.getElementById("menu-navegacao");
 

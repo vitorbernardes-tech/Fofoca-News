@@ -63,7 +63,6 @@
   box-shadow: 0 16px 32px rgba(27, 19, 48, 0.12);
 }
 
-/* Identidade cromatica de cada materia na listagem */
 .conteudo-principal[data-pagina="noticias"] .card-noticia[data-materia="fut"] {
   --cor-card: #059669;
   --bg-badge: #ecfdf5;
@@ -173,17 +172,4 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="noticias"] .card-notic
     width: 100%;
     justify-content: center;
   }
-}
-
-footer {
-  padding: 2.5rem 2rem; /* Mais altura/respiro */
-}
-
-footer a,
-footer nav a {
-  font-size: 1.05rem; /* Aumenta o tamanho dos links (Início, Sobre, Notícias, Contato) */
-}
-
-footer p {
-  font-size: 0.95rem; /* Aumenta o texto de copyright */
 }

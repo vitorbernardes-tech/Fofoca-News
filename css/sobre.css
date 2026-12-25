@@ -16,7 +16,6 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="sobre"] {
   --fundo-sobre-suave: #211936;
 }
 
-/* Hero da pagina Sobre */
 .conteudo-principal[data-pagina="sobre"] .introducao-sobre {
   background: linear-gradient(
     135deg,
@@ -45,7 +44,6 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="sobre"] {
   line-height: 1.65;
 }
 
-/* Dois cards lado a lado */
 .conteudo-principal[data-pagina="sobre"] .grade-sobre {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -90,7 +88,6 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="sobre"] {
   font-size: 0.92em;
 }
 
-/* Faixa da stack */
 .conteudo-principal[data-pagina="sobre"] .bloco-stack {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -134,7 +131,6 @@ html[data-tema="escuro"] .conteudo-principal[data-pagina="sobre"] {
   line-height: 1.5;
 }
 
-/* Atalho final */
 .conteudo-principal[data-pagina="sobre"] .atalho-final {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
